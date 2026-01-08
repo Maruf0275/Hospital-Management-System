@@ -1,0 +1,215 @@
+/* Custom styles for Hospital Management System */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,.1);
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.1);
+    margin-bottom: 20px;
+}
+
+.card-header {
+    border-radius: 10px 10px 0 0 !important;
+}
+
+.btn {
+    border-radius: 5px;
+    padding: 8px 16px;
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.badge {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+}
+
+footer {
+    margin-top: 50px;
+    border-top: 1px solid #dee2e6;
+}
+
+.messages {
+    position: relative;
+    z-index: 1000;
+}
+
+/* Dashboard cards */
+.card.text-white .card-footer {
+    background-color: rgba(0, 0, 0, 0.1);
+    border-top: none;
+}
+
+.card.text-white .card-footer a {
+    font-weight: 500;
+}
+
+/* Login page */
+.fa-hospital {
+    color: #0d6efd;
+}
+
+/* Form styling */
+.form-control, .form-select {
+    border-radius: 5px;
+}
+
+.form-control:focus, .form-select:focus {
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .navbar-nav {
+        padding-top: 10px;
+    }
+    
+    .card-body {
+        padding: 15px;
+    }
+}
+
+/* Table enhancements */
+.table tbody tr {
+    transition: background-color 0.2s;
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.table-search {
+    margin-bottom: 1rem;
+}
+
+.table-search input {
+    border-radius: 5px;
+}
+
+/* Bulk action bar */
+.bulk-action-bar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    margin-bottom: 1rem;
+}
+
+/* Toast notifications */
+.toast-container {
+    z-index: 9999;
+}
+
+/* Loading spinner */
+.spinner-border-sm {
+    width: 1rem;
+    height: 1rem;
+}
+
+/* Form validation */
+.was-validated .form-control:invalid,
+.form-control.is-invalid {
+    border-color: #dc3545;
+}
+
+.was-validated .form-control:valid,
+.form-control.is-valid {
+    border-color: #198754;
+}
+
+.invalid-feedback {
+    display: block;
+    color: #dc3545;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}
+
+/* Search results info */
+.search-results {
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+}
+
+/* Pagination controls */
+.pagination-controls {
+    margin-top: 1rem;
+}
+
+.pagination {
+    margin-bottom: 0.5rem;
+}
+
+/* Status badges animation */
+.badge {
+    transition: transform 0.2s;
+}
+
+.badge:hover {
+    transform: scale(1.05);
+}
+
+/* Dashboard card animations */
+.card {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Print styles */
+@media print {
+    .navbar,
+    .btn,
+    footer,
+    .table-search,
+    .pagination-controls,
+    .bulk-action-bar {
+        display: none !important;
+    }
+    
+    .card {
+        border: 1px solid #dee2e6 !important;
+        box-shadow: none !important;
+    }
+}
+
+/* Live clock styling */
+#live-clock {
+    font-family: 'Courier New', monospace;
+    font-weight: bold;
+}
+
+/* Row checkbox styling */
+.row-select, .select-all {
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+}
+
+/* Export and action buttons */
+.export-btn, .print-btn {
+    margin-left: 0.5rem;
+}
+
+/* Form text info */
+.form-text.text-info {
+    color: #0dcaf0 !important;
+}
+
